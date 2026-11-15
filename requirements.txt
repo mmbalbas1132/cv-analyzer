@@ -1,0 +1,22 @@
+# Dependencias de ejecución (versiones fijadas). Python 3.11+ (probado con 3.13).
+streamlit[auth]==1.67.0
+pydantic==2.14.3
+pydantic-settings==2.16.3
+
+# LangChain + proveedores de IA
+langchain-core==1.8.0
+langchain-openai==1.8.0          # OpenAI y DeepSeek (API compatible con OpenAI)
+openai==3.51.0
+langchain-google-genai==4.5.0    # Google Gemini
+google-genai==3.3.0
+
+# PDF
+pdfplumber==0.11.10
+pdfminer.six==20260107
+
+# Detección de tipo MIME (libmagic).
+#  - Linux: requiere el paquete del sistema libmagic1 (apt install libmagic1)
+#  - macOS: brew install libmagic
+#  - Windows: python-magic-bin incluye la DLL de libmagic
+python-magic==0.4.27 ; sys_platform != "win32"
+python-magic-bin==0.4.14 ; sys_platform == "win32"

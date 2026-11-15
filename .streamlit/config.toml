@@ -1,0 +1,31 @@
+# Configuración de Streamlit para demo/producción.
+# Documentación: https://docs.streamlit.io/develop/api-reference/configuration/config.toml
+
+[server]
+# Tamaño máximo de subida en MB. Debe coincidir con PDF_MAX_BYTES del .env (5 MB).
+maxUploadSize = 5
+# Tamaño máximo de mensaje por WebSocket (MB).
+maxMessageSize = 50
+# Protección CSRF para las subidas de archivos.
+enableXsrfProtection = true
+enableCORS = true
+# No recargar el código automáticamente al guardar (solo útil en desarrollo).
+runOnSave = false
+
+[browser]
+# No enviar estadísticas de uso a Streamlit.
+gatherUsageStats = false
+
+[client]
+# No mostrar trazas ni mensajes de excepción en el navegador (solo en consola/logs).
+showErrorDetails = "none"
+# Oculta las opciones de desarrollador del menú.
+toolbarMode = "minimal"
+
+[runner]
+# Desactiva la "magia" de Streamlit (variables sueltas que se pintan solas).
+magicEnabled = false
+
+[theme]
+base = "light"
+primaryColor = "#2563EB"

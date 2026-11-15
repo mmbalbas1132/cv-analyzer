@@ -1,0 +1,24 @@
+# Secretos
+.env
+.streamlit/secrets.toml
+
+# Datos personales: nunca versionar CVs reales
+*.pdf
+!tests/fixtures/*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Sistema / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
