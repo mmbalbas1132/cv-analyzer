@@ -4,7 +4,7 @@
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.67-FF4B4B?logo=streamlit&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1.8-1C3C3C)
 ![Pydantic](https://img.shields.io/badge/Pydantic-v2-E92063?logo=pydantic&logoColor=white)
-![Tests](https://img.shields.io/badge/tests-196%20passing-2EA44F)
+[![CI](https://github.com/mmbalbas1132/cv-analyzer/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mmbalbas1132/cv-analyzer/actions/workflows/ci.yml)
 ![Licencia](https://img.shields.io/badge/licencia-MIT-blue)
 
 **Analiza el ajuste de un currículum a una oferta de empleo en segundos, con una puntuación explicable, resistente a la manipulación y con la IA que tú elijas.**
